@@ -23,8 +23,7 @@ The test set contained **1,028 invoices**, including **369 delayed invoices**. E
 
 The random benchmark is calculated as `468 × (369 / 1,028)`, rather than an observed random sample. Individual random samples would vary.
 
-![Delays identified at the same selection volume](images/model_comparison.png)
-
+![Model comparison](https://raw.githubusercontent.com/sharla123/invoice-approval-delay-capstone/main/invoice-approval-delay-capstone/invoice-approval-delay-capstone/images/model_comparison.png)
 ## Data and preparation
 - Source: de-identified internal Tipalti Bill Details and Bill Line Details reports, exported October 2, 2026.
 - Creation dates: September 1, 2025–August 31, 2026.
@@ -53,12 +52,11 @@ Evaluation included precision, recall, F1, average precision, confusion matrices
 ## Why weekday mattered
 In training, **51.84%** of Friday invoices were delayed compared with **19.91%** of Monday invoices. An invoice created Friday and approved Monday can span three calendar days. This suggests the calendar should be considered when interpreting delays; it does not prove weekends caused the entire difference.
 
-![Training approval delay rates by creation weekday](images/weekday_delay_rates.png)
+![Weekday delay rates](https://raw.githubusercontent.com/sharla123/invoice-approval-delay-capstone/main/invoice-approval-delay-capstone/invoice-approval-delay-capstone/images/weekday_delay_rates.png)
 
 Department differences also informed the simple benchmark. The following chart uses the full eligible dataset for descriptive EDA, not the training-only rule rates.
 
-![Approval delay rates in selected departments](images/department_delay_rates.png)
-
+![Department delay rates](https://raw.githubusercontent.com/sharla123/invoice-approval-delay-capstone/main/invoice-approval-delay-capstone/invoice-approval-delay-capstone/images/department_delay_rates.png)
 ## Recommendation and limitations
 Compare the weekday model and unchanged department rule on newer invoices before a limited pilot. The six additional delays identified by the model do not yet justify replacing the rule.
 
