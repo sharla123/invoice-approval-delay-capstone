@@ -85,6 +85,5 @@ Python, pandas, data cleaning, EDA, feature engineering, logistic regression, de
 
 ## Sources
 - Tipalti. (2026). *Bill Details and Bill Line Details* [De-identified internal reports exported October 2, 2026; not publicly distributed].
-- scikit-learn developers. (n.d.). [Metrics and scoring: Quantifying the quality of predictions](https://scikit-learn.org/stable/modules/model_evaluation.html).
 
 All charts were created for this project.
